@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "lava-mover",
+  "version": "${version}",
+  "name": "Lava Mover",
+  "description": "Meteor addon that moves lava buckets into your hotbar.",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.example.lavamover.LavaMoverAddon"]
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": ["${mc_version}"],
+    "meteor-client": "*"
+  }
+}
